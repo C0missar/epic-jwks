@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy</title>
+<style>
+  body { font-family: Georgia, "Times New Roman", serif; max-width: 42rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.6; color: #222; background: #fff; }
+  h1 { font-size: 1.6rem; margin-bottom: 0.2rem; }
+  h2 { font-size: 1.15rem; margin-top: 1.8rem; }
+  .date { color: #666; margin-top: 0; }
+</style>
+</head>
+<body>
+<h1>Privacy Policy</h1>
+<p class="date">Effective December 7, 2026</p>
+
+<h2>What this application is</h2>
+<p>This is a personal health-records application written and used by a single individual (GitHub user C0missar) to retrieve copies of his own medical records from his healthcare providers, as permitted under HIPAA's patient right of access and the 21st Century Cures Act. It is not offered to, and does not serve, any other user.</p>
+
+<h2>What data it accesses</h2>
+<p>With the patient's explicit authorization at each provider's patient portal, the application reads the patient's own health records through the provider's standard patient-access FHIR API. It does not write, change, or delete any data in a provider's system.</p>
+
+<h2>Where data is stored</h2>
+<p>Retrieved records are stored only on the patient's own computer. The application has no server, cloud storage, or database of its own, and no record data is transmitted anywhere other than from the provider directly to that computer.</p>
+
+<h2>Sharing</h2>
+<p>The application does not sell, share, disclose, or transfer health data to any third party. It contains no advertising, analytics, or tracking of any kind. The patient may choose to share copies of his own records with his healthcare providers.</p>
+
+<h2>Security</h2>
+<p>The application authenticates to providers using signed requests with a private key that never leaves the patient's computer. Access tokens and retrieved records are kept in files readable only by the patient's own user account.</p>
+
+<h2>Revoking access</h2>
+<p>Authorization can be revoked at any time from each provider's patient portal (for example, the linked-apps settings in MyChart). Revoking access stops all further retrieval from that provider.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy may be directed to the developer through GitHub: <a href="https://github.com/C0missar">github.com/C0missar</a>.</p>
+</body>
+</html>
