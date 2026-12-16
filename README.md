@@ -1,29 +1,20 @@
-# Personal Health Records Retriever
+# epic-jwks
 
-A personal-use application that retrieves the developer's own medical records from his healthcare providers through their standard patient-access FHIR APIs, as provided for under HIPAA's right of access and the 21st Century Cures Act.
+Public pages for **Personal Records**, a personal tool that downloads my own health records
+(and my household's, each with their own sign-in) from health care providers and Medicare to my own
+computer.  It is not a public app or a business.  The same documents apply to every registration:
+Epic, athenahealth, and CMS Blue Button.  (Epic lists the app under its earlier name, "Stan Ward Personal Records.")
 
-The application is used by one person, for his own records only. It is not offered to or used by anyone else.
+| File | What it is |
+|---|---|
+| [privacy.html](https://c0missar.github.io/epic-jwks/privacy.html) | Privacy policy |
+| [terms.html](https://c0missar.github.io/epic-jwks/terms.html) | Terms of service |
+| [readme.txt](https://c0missar.github.io/epic-jwks/readme.txt) | The same terms as plain text (the terms address on the Epic registration) |
+| [epic-public-jwks.json](https://c0missar.github.io/epic-jwks/epic-public-jwks.json) | Public signing key for production registrations |
+| [epic-public-jwks-nonprod.json](https://c0missar.github.io/epic-jwks/epic-public-jwks-nonprod.json) | Public signing key for test (non-production) registrations |
 
-## How it works
+The key files hold **public** keys only.  They let a health record system verify that a sign-in request
+really came from this app.  The matching private keys never leave my own computer and are not stored
+here.
 
-- **Standard:** SMART App Launch (standalone launch) with FHIR R4.
-- **Client type:** Confidential client authenticating with signed JWTs (RS384). The private keys never leave the user's computer.
-- **Access:** Read-only. The application never creates, changes, or deletes data in a provider's system.
-- **Data scope:** USCDI data elements made available through each provider's patient-access API.
-- **Storage:** Retrieved records are stored only on the user's own computer. There is no server, cloud storage, analytics, or third-party sharing.
-- **Revocation:** Access can be revoked at any time from each provider's patient portal.
-
-## Public keys
-
-This repository publishes only the application's **public** signing keys:
-
-- Production: [`jwks.json`](https://c0missar.github.io/epic-jwks/jwks.json)
-- Non-production: [`jwks-nonprod.json`](https://c0missar.github.io/epic-jwks/jwks-nonprod.json)
-
-## Privacy
-
-See the [privacy policy](https://c0missar.github.io/epic-jwks/privacy.html).
-
-## Contact
-
-GitHub: [C0missar](https://github.com/C0missar)
+Contact: Stan@StanWard.net

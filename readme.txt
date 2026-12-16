@@ -1,13 +1,13 @@
-Stan Ward Personal Records: terms of service
+Personal Records: terms of service
 
 Effective December 15, 2026.  Applies to every registration of this app (Epic, athenahealth, and CMS Blue Button).
 Privacy policy: https://c0missar.github.io/epic-jwks/privacy.html
 
 THE APP AND WHO MAY USE IT
 
-Stan Ward Personal Records (the "app") is a personal tool, used only by Stanly Ward and
-members of his household, each for his or her own health records.  What it does with data is
-described in its privacy policy.  Using the app means accepting these terms and that policy.
+Personal Records (the "app") is a personal tool, used only by Stanly Ward and members of his
+household, each for his or her own health records.  What it does with data is described in
+its privacy policy.  Using the app means accepting these terms and that policy.
 
 THE USER'S RESPONSIBILITIES
 
