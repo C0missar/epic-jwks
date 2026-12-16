@@ -1,39 +1,27 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy</title>
-<style>
-  body { font-family: Georgia, "Times New Roman", serif; max-width: 42rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.6; color: #222; background: #fff; }
-  h1 { font-size: 1.6rem; margin-bottom: 0.2rem; }
-  h2 { font-size: 1.15rem; margin-top: 1.8rem; }
-  .date { color: #666; margin-top: 0; }
-</style>
-</head>
-<body>
-<h1>Privacy Policy</h1>
-<p class="date">Effective December 7, 2026</p>
-
-<h2>What this application is</h2>
-<p>This is a personal health-records application written and used by a single individual (GitHub user C0missar) to retrieve copies of his own medical records from his healthcare providers, as permitted under HIPAA's patient right of access and the 21st Century Cures Act. It is not offered to, and does not serve, any other user.</p>
-
-<h2>What data it accesses</h2>
-<p>With the patient's explicit authorization at each provider's patient portal, the application reads the patient's own health records through the provider's standard patient-access FHIR API. It does not write, change, or delete any data in a provider's system.</p>
-
-<h2>Where data is stored</h2>
-<p>Retrieved records are stored only on the patient's own computer. The application has no server, cloud storage, or database of its own, and no record data is transmitted anywhere other than from the provider directly to that computer.</p>
-
+<title>Stan Ward Personal Records: privacy policy</title>
+<style>body{font-family:Georgia,serif;max-width:46em;margin:2em auto;padding:0 1em;line-height:1.55;color:#222}h1{font-size:1.6em}h2{font-size:1.15em;margin-top:1.6em}.eff{color:#555}code{font-size:.9em}</style></head><body>
+<h1>Stan Ward Personal Records: privacy policy</h1>
+<p class="eff">Effective December 15, 2026.&nbsp; Applies to every registration of this app (Epic, athenahealth, and CMS Blue Button).&nbsp; See also the <a href="terms.html">terms of service</a>.</p>
+<h2>Who operates the app and who uses it</h2>
+<p>Stan Ward Personal Records is a personal software tool written and run by Stanly Ward, an individual in Dundee, Illinois.&nbsp; It is not a company, product, or service, and it is not offered to the public.&nbsp; "StanWard.net," which appears as the organization name on app registrations, is Stanly Ward's personal internet domain, not a business.</p>
+<p>It is used only by Stanly Ward and members of his household, each to download his or her own health records.&nbsp; Each person authorizes it separately, with his or her own sign-in at each provider and at Medicare.gov.&nbsp; No one can use it to see another person's data.</p>
+<h2>What data the app accesses and why</h2>
+<p>With the user's authorization, the app reads that user's own records, read-only, from two kinds of sources:</p>
+<ul><li><strong>Health care providers' patient-access APIs</strong> (SMART on FHIR, such as Epic and athenahealth), which the user signs in to with his or her patient-portal login: clinical documents, test results, visits, medications and prescriptions, immunizations, allergies, conditions, and the clinicians involved.</li><li><strong>Medicare, through the CMS Blue Button 2.0 API</strong>, which the user signs in to through Medicare.gov: Patient (name, date of birth, Medicare identifiers), Coverage (Parts A, B, and D enrollment), and Explanation of Benefit (Part A, B, and D claims, including prescription drug fills).</li></ul>
+<p>The data is used for one purpose: to give the user a complete, local copy of his or her own records, organized as documents, an index, a clinician directory, and a medications workbook.&nbsp; For example, the app lists prescription fills from Medicare next to the prescriptions found in medical records, so the user can confirm what was prescribed, by whom, and when it was filled.</p>
+<p>The app only reads.&nbsp; It never writes to, changes, or submits anything to any provider or to Medicare.</p>
+<h2>Where the data is stored and how it is protected</h2>
+<p>The app runs only on the user's own personal computer.&nbsp; There is no server, website, or cloud service operated by the developer, so records are never sent to or stored by the developer or anyone else.</p>
+<ul><li><strong>Storage:</strong> downloaded records are saved as files in a folder the user chooses on his or her computer.&nbsp; The user may choose a folder that his or her personal cloud backup service, such as Dropbox, also copies.</li><li><strong>Credentials:</strong> the app's signing keys and client secrets, and the user's access and refresh tokens are kept in files on the same computer, readable only by the user's own account (file permission 600).&nbsp; They are never written to the records folder, logs, or any shared location.</li><li><strong>Transport:</strong> all communication with providers and Medicare uses HTTPS.&nbsp; The sign-in returns to the app through a local address on the user's own computer (https://localhost).</li><li><strong>Scope:</strong> the app requests only the read access listed above.</li></ul>
 <h2>Sharing</h2>
-<p>The application does not sell, share, disclose, or transfer health data to any third party. It contains no advertising, analytics, or tracking of any kind. The patient may choose to share copies of his own records with his healthcare providers.</p>
-
-<h2>Security</h2>
-<p>The application authenticates to providers using signed requests with a private key that never leaves the patient's computer. Access tokens and retrieved records are kept in files readable only by the patient's own user account.</p>
-
-<h2>Revoking access</h2>
-<p>Authorization can be revoked at any time from each provider's patient portal (for example, the linked-apps settings in MyChart). Revoking access stops all further retrieval from that provider.</p>
-
-<h2>Contact</h2>
-<p>Questions about this policy may be directed to the developer through GitHub: <a href="https://github.com/C0missar">github.com/C0missar</a>.</p>
-</body>
-</html>
+<p>The app does not share health data with anyone.&nbsp; It does not sell data, show advertising, use analytics or tracking, or send data to third parties.&nbsp; The only outside services it contacts, other than the user's providers and Medicare, are public reference directories, and it sends them only drug codes and provider identifiers, never personal information:</p>
+<ul><li>the National Library of Medicine's RxNav service, to look up drug names from drug codes (NDC and RxNorm);</li><li>the CMS NPPES NPI Registry, to look up the names of prescribers and pharmacies from their NPI numbers.</li></ul>
+<p>The user may share his or her own downloaded files with clinicians or family at his or her own discretion.</p>
+<h2>Your control over access and data</h2>
+<ul><li><strong>Revoking access:</strong> the user can stop the app's access at any time from each source: in Medicare.gov's connected apps, and in each provider's patient portal (for example, MyChart's linked apps).&nbsp; Access also ends automatically when the authorization period each source grants expires.&nbsp; After either, the app can no longer retrieve data.</li><li><strong>Removing the connection in the app:</strong> running <code>medrecords remove-org</code> deletes the stored tokens from the user's computer.</li><li><strong>Deleting data:</strong> because all data is on the user's own computer, the user deletes it simply by deleting the files.&nbsp; The developer holds no copy to delete.</li><li><strong>Opting in:</strong> the app retrieves nothing from a source until the user signs in to that provider or Medicare.gov and approves access on its own consent screen.</li></ul>
+<h2>Children, changes, and contact</h2>
+<ul><li><strong>Children:</strong> the app is not directed to children under 13 and is used only by adults.</li><li><strong>Changes:</strong> any change to this policy will be posted with a new effective date before it takes effect.&nbsp; A change that would broaden how health data is used will not apply to data retrieved before the change without the user's consent.</li><li><strong>Contact:</strong> Stanly Ward, Dundee, Illinois.&nbsp; Email: <a href="mailto:Stan@StanWard.net">Stan@StanWard.net</a>.</li></ul>
+</body></html>
