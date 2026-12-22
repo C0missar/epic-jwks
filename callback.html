@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<title>Personal Records sign-in</title>
+<script>
+  // Hands the sign-in result to medrecords, which is listening on this computer.  Nothing is stored or sent
+  // anywhere else: the browser itself goes on to https://localhost:8765/callback with the same parameters.
+  location.replace("https://localhost:8765/callback" + location.search);
+</script>
+</head>
+<body>
+<p>Returning to Personal Records on this computer&hellip;</p>
+<p>If nothing happens, medrecords is not waiting for a sign-in.  Start <code>medrecords authorize</code> and try again.</p>
+</body>
+</html>
